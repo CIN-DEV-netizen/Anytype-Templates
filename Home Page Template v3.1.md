@@ -1,18 +1,13 @@
-# Template: [Site Name] Home Page (Community-Building)
+# Template: Home Page (Personal site template)
 
-**Type:** Template (fill-in framework for Anytype pages/channels)
-**Version:** 3.0 — 2026-11-30
-**Purpose:** A home page for a personally-run site or public Anytype channel with its own custom name, written for a technical-minded audience. Optimized for turning visitors into community members through invitation and usefulness, not conversion.
-
----
-
-## How to use
-
-Create this as a Template on an "Article" or custom Page type in Anytype, or duplicate it into your public channel. Everything in `[brackets]` is yours to fill. The site has a **custom name**, not your personal name — brand the page around the name and its premise; the personal voice comes through in the writing itself.
-
-**Audience assumption:** readers are technical. They value precision, working links, source availability, and honesty about trade-offs. They're allergic to marketing language. Show, don't pitch.
-
-**The mindset:** a landing page converts; a home page *invites*. Technical people stick around for consistently useful output and a place to trade ideas — give them both, visible within one minute.
+>**Type:** Template (fill-in framework)
+>
+>**Version:** 3.1 --> 2026-11-30
+>
+>**Purpose:** A home page for a personally-run site or public Anytype channel.
+>
+>**How to use:**
+>Create this as a Template on an "Article" or custom Page type in Anytype, or duplicate it into your channel. Everything in `[brackets]` is yours to fill.
 
 ---
 
@@ -27,14 +22,14 @@ Create this as a Template on an "Article" or custom Page type in Anytype, or dup
 
 ---
 
-## 🌱 Start here
+## ✨ Start here
 *What a first-time visitor should do in their first minute.*
 - **New here?** → [link to your best / most representative piece]
 - **Want to contribute?** → [Join in section below]
 - **Just browsing?** → latest entries below
 
-## 📌 Now
-*What you're currently building, debugging, or investigating. Date every entry — a stale log is worse than no log. Technical readers check this first to see if the site's active.*
+## 📌 Activities
+*What you're currently working on; building, debugging, investigating, etc. Date every entry — a stale log is worse than no log. Technical readers check this first to see if the site's active.*
 - [YYYY-MM] [active project / investigation, one line + link if any]
 - [YYYY-MM] [open problem you're chewing on — unanswered questions attract the right people]
 
